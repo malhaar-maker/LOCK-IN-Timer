@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Focus Lock tf IN</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1> LOCK TF IN</h1>
+
+  <div class="controls">
+    <label>Pre-lock (min)</label>
+    <input id="prelockInput" type="number" value="2">
+
+    <label>Focus (min)</label>
+    <input id="focusInput" type="number" value="50">
+
+    <label>Short Break (min)</label>
+    <input id="shortBreakInput" type="number" value="5">
+
+    <label>Long Break (min)</label>
+    <input id="longBreakInput" type="number" value="15">
+  </div>
+
+  <div id="timer">00:00</div>
+
+<div class="buttons-container">
+  <div class="buttons left">
+    <button onclick="startFocus()">Start Focus</button>
+    <button onclick="startShortBreak()">Short Break</button>
+    <button onclick="startLongBreak()">Long Break</button>
+  </div>
+
+  <div class="buttons right">
+    <button onclick="pauseTimer()">Pause / Resume</button>
+    <button onclick="skipPrelock()">Skip Pre-lock</button>
+    <button onclick="toggleFullscreen()">Fullscreen</button>
+  </div>
+</div>
+  <audio id="siren" src="siren.mp3"></audio>
+
+  <script src="timer.js"></script>
+</body>
+</html>
